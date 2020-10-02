@@ -335,6 +335,10 @@ To build a new Docker image from the Data Analytics Server source code, you can 
 6. Make your POST requests to the following URL: http://localhost:8081/<service_name>
 
 
+
+
+
+
 To push the image to the ACTIVAGE repository run the following commands.
 
 ```
