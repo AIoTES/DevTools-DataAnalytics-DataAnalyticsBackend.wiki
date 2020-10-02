@@ -334,6 +334,7 @@ To build a new Docker image from the Data Analytics Server source code, you can 
 5. Run: `docker run -p 8081:8081 <IMAGE_ID>`
 6. Make your POST requests to the following URL: http://localhost:8081/<service_name>
 
+
 To push the image to the ACTIVAGE repository run the following commands.
 
 ```
@@ -341,6 +342,7 @@ docker login docker-activage.satrd.es
 docker tag <IMAGE_ID> docker-activage.satrd.es/data-analytics-server:0.2.1
 docker push docker-activage.satrd.es/data-analytics-server:0.2.1
 ```
+
 
 # License
 
