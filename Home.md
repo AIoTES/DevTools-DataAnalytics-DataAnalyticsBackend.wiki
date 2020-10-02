@@ -1,12 +1,10 @@
 # Data analytics server
 
-The Data Analytics server is a nodejs application that exposes an API for using data analytics methods. In order to run this application use the following command:
+The Data Analytics server is a collection of data analytics methods available as web service through a common API. The Data Analytics server covers methods such as data summarization and feature extraction, dimensionality reduction, clustering, anomaly detection and prediction.
 
-**docker run -it -p 8081:8081 --name data-analysis-api docker-activage.satrd.es/data-analytics-server:0.2.2**
+You can find instructions about how to install and use the Data Analytics server [here](Installation.md).
 
-It will pull the corresponding image and run it. The application will be available on port 8081. If you want to change this, please change the "*-p 8081:8081*" of the aforementioned command. Make sure that you have first logged in to the AIoTES private Docker registry.
-
-The data analytics server supports the following services.
+The Data Analytics Server covers the following categories of methods.
 
 ## Data manipulation
 
