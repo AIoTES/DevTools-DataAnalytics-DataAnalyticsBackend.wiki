@@ -2,7 +2,7 @@
 
 The Data Analytics server is a collection of data analytics methods available as web service through a common API. The Data Analytics server covers methods such as data summarization and feature extraction, dimensionality reduction, clustering, anomaly detection and prediction.
 
-You can find instructions about how to install and use the Data Analytics server [here](Installation.md).
+You can find instructions about how to install and use the Data Analytics server [here](./Installation.md).
 
 The Data Analytics Server covers the following categories of methods.
 
@@ -10,7 +10,7 @@ The Data Analytics Server covers the following categories of methods.
 
 Services for filtering, mutating, etc. the input data.
 
-* [Filter](filter.md)
+* [Filter](./filter.md)
 * [Mutate](mutate.md)
 
 ## Feature extraction
