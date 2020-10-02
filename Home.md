@@ -11,58 +11,58 @@ The Data Analytics Server covers the following categories of methods.
 Services for filtering, mutating, etc. the input data.
 
 * [Filter](wiki/filter)
-* [Mutate](mutate.md)
+* [Mutate](wiki/mutate)
 
 ## Feature extraction
 
 Services for extracting summaries and features from the input data.
 
-* [Summary statistics](summary.md)
-* [Group Summarization](group_summarization.md)
-* [Counting service](count.md)
-* [Histogram](histogram.md)
+* [Summary statistics](wiki/summary)
+* [Group Summarization](wiki/group_summarization)
+* [Counting service](wiki/count)
+* [Histogram](wiki/histogram)
 
 ## Dimensionality reduction
 
 Services for reducing the dimensionality of the input data.
 
-* [Multidimensional Scaling (MDS)](mds.md)
-* [Autoencoder (training)](autoencoder.md)
-* [Autoencoder (encoding)](autoencoder_encode.md)
+* [Multidimensional Scaling (MDS)](wiki/mds)
+* [Autoencoder (training)](wiki/autoencoder)
+* [Autoencoder (encoding)](wiki/autoencoder_encode)
 
 ## Clustering
 
 Services for identifying clusters in the input data.
 
-* [k-means](kmeans.md)
-* [DBSCAN](dbscan.md)
+* [k-means](wiki/kmeans)
+* [DBSCAN](wiki/dbscan)
 
 
 ## Anomaly detection
 
 Services for detecting anomalies in the input data.
 
-* [Local Outlier Factor (LOF)](lof.md)
-* [CUSUM](cusum.md)
+* [Local Outlier Factor (LOF)](wiki/lof)
+* [CUSUM](wiki/cusum)
 
 ## Time-series prediction
 
 Services for predicting future values given the input data.
 
-* [ARIMA (training)](arimatrain.md)
-* [ARIMA (prediction)](arimapredict.md)
+* [ARIMA (training)](wiki/arimatrain)
+* [ARIMA (prediction)](wiki/arimapredict)
 
 ## Probabilistic prediction
 
 Services for predicting labels for the input data.
 
-* [Hidden Markov Model (HMM) (training)](hiddenmarkov_train.md)
-* [Hidden Markov Model (HMM) (prediction)](hiddenmarkov_predict.md)
+* [Hidden Markov Model (HMM) (training)](wiki/hiddenmarkov_train)
+* [Hidden Markov Model (HMM) (prediction)](wiki/hiddenmarkov_predict)
 
 ## Graph construction
 
 Services for constructing graph representations of the input data, to be used in graph-based visualizations.
 
-* [k-partite graph](kpartite.md)
-* [Multi-objective graph](multiobjective.md)
+* [k-partite graph](wiki/kpartite)
+* [Multi-objective graph](wiki/multiobjective)
 
