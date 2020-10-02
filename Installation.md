@@ -1,8 +1,4 @@
-# Data analysis server
-
-This project is a data analysis server, offering data analysis tasks as web services. The server also allows the composition of basic analysis tasks into larger data analysis (non-sequential) workflows, which can be used as the underlying structure of a data analysis front-end (dashboard).
-
-## Installation
+# Installation
 
 The data analysis server runs on Node.js server and uses Python functions, so Node.js and Python needs to be installed.
 
@@ -25,7 +21,7 @@ To run the server, run the following command from within the same directory:
 node server.js
 ```
 
-## Usage
+# Usage
 
 After you start the server, it is available at the following URL:
 
@@ -35,7 +31,7 @@ http://localhost:8081/<service_name>
 
 Here, `<service_name>` is the name of the service to use, e.g. `kmeans` or `mds`. The available services can be found in `services/services.json`. The `"name"` attribute in this list is the name that can be used as the `<service_name>` in the URL.
 
-### Getting information about a service
+## Getting information about a service
 
 You can get information and examples about a service, but GETting its URL. For example, the following call:
 
@@ -165,7 +161,7 @@ returns the following response:
 
 The GET response contains the JSON schema of the service, i.e. the specification of the service's input and output, including the options that need to be specified for each service. The response also contains examples of input and expected output, which can be used to test the services. The input examples can be used in the body of the POST request, as described below.
 
-### Calling a service
+## Calling a service
 
 To call a service, you need to POST to the service's URL. The HTTP call details are the following:
 
@@ -245,7 +241,7 @@ This returns the following response:
 ]
 ```
 
-## Create a new service
+# Create a new service
 
 To add a new service to the API, go to one of the categories in the `services` directory (or add a new category directory, if needed), and create a new directory named after your new service.
 
@@ -295,7 +291,7 @@ To register the new service in the data analysis API server, you need to add an 
 }
 ```
 
-### Calling Python scripts
+## Calling Python scripts
 
 If a service needs to call a Python script, it can use the `runPythonScript` function, available in `utilities.js`:
 
@@ -319,6 +315,6 @@ The `<input_file_name>` and `<output_file_name>` arguments are the names of temp
 
 See `services/clustering/kmeans` for an example of a service calling a Python script.
 
-## License
+# License
 
 Apache 2.0
